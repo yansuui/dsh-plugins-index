@@ -63,12 +63,12 @@
     {
       "name": "@local/subagent-studio",
       "title": {
-        "en": "Subagent Studio",
+        "en": "Subagent studio",
         "zh": "子代理工坊"
       },
       "description": {
-        "en": "Configure named subagents with their own instructions and model routes, set shared backup models for the whole profile plus per-subagent ones, let DSH delegate to them, and follow each subagent's conversation in a dedicated view.",
-        "zh": "配置带独立指令与模型路线的具名子代理，可为整个 Profile 设置通用备选模型、也可为单个子代理设置备选模型，让 DSH 随时调用它们，并在专属视图中查看每个子代理的对话。"
+        "en": "Manage a searchable library of named subagents with explicit saving, configure per-agent and shared backup models, and follow delegated runs with filters, follow-up instructions, and interruption.",
+        "zh": "在可搜索的代理库中管理具名子代理并显式保存，分别设置代理专属和通用备选模型，并在运行视图中筛选、追加指令和中断委派任务。"
       },
       "icon": "icons/local--subagent-studio.svg",
       "repository": {
@@ -81,17 +81,17 @@
           "personal"
         ],
         "sortKeys": {
-          "updated": 1792739371
+          "updated": 1796368178
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1792739371,
+          "publishTimestamp": 1796368178,
           "source": {
             "type": "git",
             "url": "https://github.com/yansuui/dsh-plugins.git",
-            "commit": "3a35fc1be6a8424068b4e1f4132c42f685da2805",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
             "path": "subagent-studio"
           }
         }
@@ -100,12 +100,12 @@
     {
       "name": "@local/usage-meter",
       "title": {
-        "en": "Token usage",
-        "zh": "Token 用量"
+        "en": "Usage statistics",
+        "zh": "用量统计"
       },
       "description": {
-        "en": "Counts the tokens every session in this profile spent: totals, per model, per day, and the sessions that used the most.",
-        "zh": "统计本配置文件内所有会话消耗的 token：总计、按模型、按日，以及用量最高的会话。"
+        "en": "Local DSH usage statistics, trends, and token receipts.",
+        "zh": "查看 DSH 本地用量统计、趋势与 Token 收据。"
       },
       "icon": "icons/local--usage-meter.svg",
       "repository": {
@@ -118,10 +118,20 @@
           "personal"
         ],
         "sortKeys": {
-          "updated": 1793258285
+          "updated": 1796368178
         }
       },
       "versions": [
+        {
+          "version": "1.5.6",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "usage-meter"
+          }
+        },
         {
           "version": "1.1.0",
           "publishTimestamp": 1793258285,
@@ -137,12 +147,12 @@
     {
       "name": "@local/mcp-manager",
       "title": {
-        "en": "MCP Servers",
+        "en": "MCP servers",
         "zh": "MCP 服务器"
       },
       "description": {
-        "en": "Register the MCP servers this profile connects to, and let the agent manage them with a tool.",
-        "zh": "注册本配置连接的 MCP 服务器，并让模型用一个工具来管理它们。"
+        "en": "Browse and manage the MCP servers this profile connects to: roster, live sessions, tools, resources, prompts, connection log and the online catalogue.",
+        "zh": "浏览并管理本配置连接的 MCP 服务器：名单、实时会话、工具、资源、提示词、连接日志与在线目录。"
       },
       "icon": "icons/local--mcp-manager.svg",
       "repository": {
@@ -155,10 +165,20 @@
           "personal"
         ],
         "sortKeys": {
-          "updated": 1792739268
+          "updated": 1796368178
         }
       },
       "versions": [
+        {
+          "version": "2.0.2",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "mcp-manager"
+          }
+        },
         {
           "version": "1.0.0",
           "publishTimestamp": 1792739268,
@@ -193,10 +213,23 @@
           "personal"
         ],
         "sortKeys": {
-          "updated": 1794670352
+          "updated": 1796368178
         }
       },
       "versions": [
+        {
+          "version": "0.18.13",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "dsh-agent-memory-autofork"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        },
         {
           "version": "0.18.3",
           "publishTimestamp": 1794670352,
@@ -234,6 +267,295 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/dsh-auto-continue",
+      "title": "自动继续",
+      "description": "在 DSH 会话因连接错误、轮次上限或非用户中断结束后，自动恢复、提前压缩或新建干净会话交接任务",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "dsh-auto-continue"
+      },
+      "metadata": {
+        "category": "session",
+        "labels": [
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.6",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "dsh-auto-continue"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/dsh-desktop-alert",
+      "title": {
+        "en": "Desktop alerts",
+        "zh": "桌面提醒"
+      },
+      "description": {
+        "en": "Pops a Windows desktop notification when a session finishes, the agent asks you a question, or a tool call waits for your approval; click it to open that session. Works while DSH Desktop is running.",
+        "zh": "会话完成、AI 向你提问或工具调用等待审批时，在 Windows 桌面弹出系统通知；点击通知直接回到对应会话。仅在 DSH Desktop 运行时有效。"
+      },
+      "icon": "icons/local--dsh-desktop-alert.svg",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "dsh-desktop-alert"
+      },
+      "metadata": {
+        "category": "ui",
+        "labels": [
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "dsh-desktop-alert"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dely0/dsh-personal-workbench",
+      "title": {
+        "en": "Daily plan",
+        "zh": "每日计划"
+      },
+      "description": {
+        "en": "Your own daily plan: schedule from chat or by hand, get overlap warnings, daily and timed reminders, and a completion progress view.",
+        "zh": "用户自己的每日计划：AI 对话直接排期、手动增删改、排期重复提醒、每日/定时提醒与完成进度。"
+      },
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "dsh-personal-workbench"
+      },
+      "metadata": {
+        "category": "tools",
+        "labels": [
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0.0",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "dsh-personal-workbench"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/dsh-privacy-suite",
+      "title": {
+        "en": "Local privacy protection",
+        "zh": "本地隐私保护"
+      },
+      "description": {
+        "en": "Automatically mask personal information and credentials before model requests, then restore placeholders locally in streamed replies and tool arguments. View memory-only request comparisons on the plugin detail page. Text only; image pixels are not inspected.",
+        "zh": "对话发送给模型前自动将个人信息、密码和密钥替换为会话占位符，模型流式回复后在本地自动还原。支持连续对话与工具参数还原；插件详情页可查看仅存内存的脱敏对照。仅处理文本，不识别图片。"
+      },
+      "icon": "icons/local--dsh-privacy-suite.svg",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "dsh-privacy-suite"
+      },
+      "metadata": {
+        "category": "tools",
+        "labels": [
+          "experimental",
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "dsh-privacy-suite"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-relay-fast",
+      "title": "Relay Fast（本地兼容修复版）",
+      "description": "DeepSeek Harness relay plugin for reasoning-effort autofill, /models sync, and a capability-aware Fast toggle.",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "dsh-relay-fast"
+      },
+      "metadata": {
+        "category": "integration",
+        "labels": [
+          "experimental",
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.2-local.1",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "dsh-relay-fast"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/personal-market",
+      "title": {
+        "en": "Plugin market",
+        "zh": "插件市场"
+      },
+      "description": {
+        "en": "Browse community, official, and personal plugins in a unified catalog with featured slides, filters, source-specific versions, automatic publishing checks, and sync status.",
+        "zh": "融合社区、官方与个人插件，提供精选轮播、搜索筛选、多来源版本详情，以及带自动预检和同步状态的个人发布。"
+      },
+      "icon": "icons/local--personal-market.svg",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "personal-market"
+      },
+      "metadata": {
+        "category": "ui",
+        "labels": [
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "personal-market"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/agent-session-import",
+      "title": {
+        "en": "Agent Session Import",
+        "zh": "本地会话导入"
+      },
+      "description": {
+        "en": "Scan or upload Codex, Claude Code, Pi, and Gemini CLI conversations and import them into DSH.",
+        "zh": "扫描或选择 Codex、Claude Code、Pi、Gemini CLI 会话文件，预览后导入为 DSH 会话。"
+      },
+      "icon": "icons/local--agent-session-import.svg",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "session-import"
+      },
+      "metadata": {
+        "category": "session",
+        "labels": [
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "session-import"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/vpn-routing",
+      "title": {
+        "en": "Model Proxy Routing",
+        "zh": "模型代理路由"
+      },
+      "description": {
+        "en": "Configure a local HTTP proxy for selected model requests.",
+        "zh": "为选定的模型请求配置本地 HTTP 代理。"
+      },
+      "icon": "icons/local--vpn-routing.svg",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "vpn-routing"
+      },
+      "metadata": {
+        "category": "integration",
+        "labels": [
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1796368178
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796368178,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "7ec184e5147e757e911f0c3ba669376b358eb23d",
+            "path": "vpn-routing"
           }
         }
       ]

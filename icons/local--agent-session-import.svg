@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Agent Session Import">
+  <defs>
+    <linearGradient id="asi-sheet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f7fb"/>
+      <stop offset="1" stop-color="#e2e9f3"/>
+    </linearGradient>
+    <linearGradient id="asi-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3f7df6"/>
+      <stop offset="1" stop-color="#17a2a2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Source transcripts waiting to be brought in -->
+  <g stroke="#8c9cb4" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M5 9h7"/>
+    <path d="M5 13h9"/>
+    <path d="M5 17h6"/>
+  </g>
+
+  <!-- The DSH session being written -->
+  <rect x="13" y="4" width="15" height="24" rx="3.5" fill="url(#asi-sheet)" stroke="#7f8fab" stroke-width="1.4"/>
+  <g stroke="#b3c0d4" stroke-width="1.4" stroke-linecap="round">
+    <path d="M20.5 8.5h4.5"/>
+    <path d="M20.5 25.5h4.5"/>
+    <path d="M20.5 18.2h4.5"/>
+  </g>
+
+  <!-- Import arrow -->
+  <g fill="none" stroke="url(#asi-accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.5 20.5v3.2c0 .9.7 1.6 1.6 1.6h4.4"/>
+    <path d="M6.2 17.6l4.3 4.3 4.3-4.3"/>
+  </g>
+</svg>
