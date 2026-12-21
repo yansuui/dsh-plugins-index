@@ -559,6 +559,46 @@
           }
         }
       ]
+    },
+    {
+      "name": "@local/dsh-comfyui-workbench",
+      "title": {
+        "en": "ComfyUI Workbench",
+        "zh": "ComfyUI 工作台"
+      },
+      "description": {
+        "en": "Dual-host visual ComfyUI workflow studio with floating Icon Rail & NodeComposer, rAF zero-rerender canvas, lazy video poster gallery, local ComfyUI launcher, and session-bound AI agent tools.",
+        "zh": "双宿主可视化 ComfyUI 流程工作台：全屏与对话右侧栏同屏联动、无框悬浮 Icon Rail、浮层 NodeComposer 参数卡、rAF 零重渲染画布、视频 Poster 懒加载媒体库、本地 ComfyUI 一键托管与会话绑定 AI 工具闭环。"
+      },
+      "icon": "icons/local--dsh-comfyui-workbench.svg",
+      "repository": {
+        "url": "https://github.com/yansuui/dsh-plugins.git",
+        "directory": "dsh-comfyui-workbench"
+      },
+      "metadata": {
+        "category": "tools",
+        "labels": [
+          "personal"
+        ],
+        "sortKeys": {
+          "updated": 1797843357
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797843357,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/yansuui/dsh-plugins.git",
+            "commit": "c4219b4da7e5264bcf783065033f800884a28ccd",
+            "path": "dsh-comfyui-workbench"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6 <0.4.0-0"
+          }
+        }
+      ]
     }
   ]
 }
