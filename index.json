@@ -581,17 +581,17 @@
           "personal"
         ],
         "sortKeys": {
-          "updated": 1797843357
+          "updated": 1797844511
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797843357,
+          "publishTimestamp": 1797844511,
           "source": {
             "type": "git",
             "url": "https://github.com/yansuui/dsh-plugins.git",
-            "commit": "c4219b4da7e5264bcf783065033f800884a28ccd",
+            "commit": "5e0277f0b1ad6f41653ddf4dbde8b5bfe90fde5f",
             "path": "dsh-comfyui-workbench"
           },
           "engines": {
