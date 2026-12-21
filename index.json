@@ -576,22 +576,18 @@
         "directory": "dsh-comfyui-workbench"
       },
       "metadata": {
-        "category": "tools",
-        "labels": [
-          "personal"
-        ],
         "sortKeys": {
-          "updated": 1797844511
+          "updated": 1797849687
         }
       },
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1797844511,
+          "publishTimestamp": 1797849687,
           "source": {
             "type": "git",
             "url": "https://github.com/yansuui/dsh-plugins.git",
-            "commit": "5e0277f0b1ad6f41653ddf4dbde8b5bfe90fde5f",
+            "commit": "338366a137e11f1c1252a3081a632e843523a4f2",
             "path": "dsh-comfyui-workbench"
           },
           "engines": {
